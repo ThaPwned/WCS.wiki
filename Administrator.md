@@ -2,7 +2,7 @@ You can make yourself an administrator by editing `cfg/source-python/wcs/privile
 ```json
 {
     "players": {
-        "dummy": {
+        "STEAMID_EXAMPLE1": {
             "wcsadmin": 1,
             "wcsadmin_githubaccess": 1,
             "wcsadmin_managementaccess": 1,
@@ -28,7 +28,7 @@ To add more than one wcsadmin simply add a comma (`,`) after the 3rd last `}` an
 ```json
 {
     "players": {
-        "dummy": {
+        "STEAMID_EXAMPLE1": {
             "wcsadmin": 1,
             "wcsadmin_githubaccess": 1,
             "wcsadmin_managementaccess": 1,
@@ -36,7 +36,7 @@ To add more than one wcsadmin simply add a comma (`,`) after the 3rd last `}` an
             "wcsadmin_raceaccess": 1,
             "vip_raceaccess": 1
         },
-        "dummy2": {
+        "STEAMID_EXAMPLE2": {
             "wcsadmin": 1,
             "wcsadmin_githubaccess": 1,
             "wcsadmin_managementaccess": 1,
