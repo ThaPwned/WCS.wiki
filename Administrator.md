@@ -47,4 +47,4 @@ To add more than one wcsadmin simply add a comma (`,`) after the 3rd last `}` an
     }
 }
 ```
-(the comma is added right above the `d` in `dummy2`)
+(the comma is added right above the `S` in `STEAMID_EXAMPLE2`)
