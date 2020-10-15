@@ -1,4 +1,4 @@
-If you encounter any of the following exceptions this may save you a bit of time figuring out what's wrong. If you encounter issues not listed below, feel free to make an issue [here](https://github.com/ThaPwned/WCS/issues) or post it on the [thread](https://forums.sourcepython.com/viewtopic.php?f=7&t=1925).
+If you encounter any of the following exceptions this may save you a bit of time figuring out what's wrong. If you encounter issues not listed below, feel free to make an issue [here](https://github.com/ThaPwned/WCS/issues), post it on the [thread](https://forums.sourcepython.com/viewtopic.php?f=7&t=1925) or ask on our Discord channel [here](https://discord.gg/NsBHz9j).
 
 
 #### json.decoder.JSONDecodeError:  Invalid control character at: line 2 column 20 (char 21)
