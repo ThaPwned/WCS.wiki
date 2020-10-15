@@ -13,7 +13,7 @@ You can make yourself an administrator by editing `cfg/source-python/wcs/privile
     }
 }
 ```
-Replace `dummy` with your steamid to gain full access.
+Replace `STEAMID_EXAMPLE1` with your steamid to gain full access.
 
 #### A breakdown of what each privilege is and what it does:
 * `wcsadmin`: If this is set to `1`, it allows the player to open the wcsadmin menu.
