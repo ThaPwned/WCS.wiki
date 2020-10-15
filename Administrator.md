@@ -14,3 +14,37 @@ You can make yourself an administrator by editing `cfg/source-python/wcs/privile
 }
 ```
 Replace `dummy` with your steamid to gain full access.
+
+#### A breakdown of what each privilege is and what it does:
+* `wcsadmin`: If this is set to `1`, it allows the player to open the wcsadmin menu.
+* `wcsadmin_githubaccess`: If this is set to `1`, it allows the player to install races and items directly on the server (learn more of how this is done here (to be added)).
+* `wcsadmin_managementaccess`: If this is set to `1`, it allows the player to manage the `races.json` file. You can change the order and if it's loaded or not.
+* `wcsadmin_playersmanagement`: If this is set to `1`, it allows the player to give xp/levels to the other players.
+* `wcsadmin_raceaccess`: If this is set to `1`, it allows the player access to any race with the `ADMIN` tag in the race's `allowonly` key.
+* `vip_raceaccess`: If this is set to `1`, it does the same as with `wcsadmin_raceaccess` above except it uses the `VIP` tag instead.
+
+#### Adding multiple wcsadmins:
+To add more than one wcsadmin simply add a comma (`,`) after the 3rd last `}` and enable/disable whatever setting like so:
+```json
+{
+    "players": {
+        "dummy": {
+            "wcsadmin": 1,
+            "wcsadmin_githubaccess": 1,
+            "wcsadmin_managementaccess": 1,
+            "wcsadmin_playersmanagement": 1,
+            "wcsadmin_raceaccess": 1,
+            "vip_raceaccess": 1
+        },
+        "dummy2": {
+            "wcsadmin": 1,
+            "wcsadmin_githubaccess": 1,
+            "wcsadmin_managementaccess": 1,
+            "wcsadmin_playersmanagement": 1,
+            "wcsadmin_raceaccess": 1,
+            "vip_raceaccess": 1
+        }
+    }
+}
+```
+(the comma is added right above the `d` in `dummy2`)
